@@ -1,0 +1,12 @@
+{
+	"plugin": "com.moigferdsrte.n.mixin.plugin.NMixinPlugin",
+	"required": false,
+	"package": "com.moigferdsrte.n.compat.bedrockify.mixin",
+	"compatibilityLevel": "JAVA_21",
+	"client": [
+		"BedrockifyClientMixin"
+	],
+	"injectors": {
+		"defaultRequire": 1
+	}
+}

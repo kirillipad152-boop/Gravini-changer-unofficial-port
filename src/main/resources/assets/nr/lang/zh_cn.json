@@ -1,0 +1,11 @@
+{
+  "attribute.name.nr.gravity_direction": "重力方向",
+  "attribute.name.nr.gravity_strength": "重力强度",
+  "config.nr.title": "重力变换配置",
+  "config.nr.category.safety": "安全机制",
+  "config.nr.directional_fall_limit_enabled": "异向重力坠落时间限制",
+  "config.nr.directional_fall_limit_enabled.tooltip": "非下方重力的连续坠落超过设定时间后，实体将受到类似虚空的持续伤害。",
+  "config.nr.directional_fall_limit_seconds": "最大坠落时间",
+  "config.nr.directional_fall_limit_seconds.tooltip": "开始受到持续虚空伤害前允许的最长连续坠落时间。",
+  "config.nr.seconds": "%s 秒"
+}

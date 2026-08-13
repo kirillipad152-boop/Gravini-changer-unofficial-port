@@ -1,0 +1,11 @@
+{
+  "attribute.name.nr.gravity_direction": "重力方向",
+  "attribute.name.nr.gravity_strength": "重力強度",
+  "config.nr.title": "重力操作設定",
+  "config.nr.category.safety": "安全設定",
+  "config.nr.directional_fall_limit_enabled": "異方向重力落下時間制限",
+  "config.nr.directional_fall_limit_enabled.tooltip": "下向き以外の重力で連続落下が設定時間を超えた場合、エンティティは虚空ダメージを継続的に受けます。",
+  "config.nr.directional_fall_limit_seconds": "最大落下時間",
+  "config.nr.directional_fall_limit_seconds.tooltip": "継続的な虚空ダメージが発生するまでの連続落下許容時間。",
+  "config.nr.seconds": "%s 秒"
+}

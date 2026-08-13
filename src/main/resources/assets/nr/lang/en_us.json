@@ -1,0 +1,11 @@
+{
+  "attribute.name.nr.gravity_direction": "Gravity Direction",
+  "attribute.name.nr.gravity_strength": "Gravity Strength",
+  "config.nr.title": "Gravity Changer Configuration",
+  "config.nr.category.safety": "Safety",
+  "config.nr.directional_fall_limit_enabled": "Directional Fall Time Limit",
+  "config.nr.directional_fall_limit_enabled.tooltip": "Applies void-like damage after a continuous non-downward fall exceeds the configured time.",
+  "config.nr.directional_fall_limit_seconds": "Maximum Fall Time",
+  "config.nr.directional_fall_limit_seconds.tooltip": "Maximum continuous fall time before void-like damage begins.",
+  "config.nr.seconds": "%s seconds"
+}

@@ -1,0 +1,11 @@
+{
+  "attribute.name.nr.gravity_direction": "Направление Гравитации",
+  "attribute.name.nr.gravity_strength": "Сила Гравитации",
+  "config.nr.title": "Gravity Changer Конфигурация",
+  "config.nr.category.safety": "Безопасность",
+  "config.nr.directional_fall_limit_enabled": "Лимит Направленного Падения",
+  "config.nr.directional_fall_limit_enabled.tooltip": "Применяет урон типа-пустоты после не непрерывного падения не направленного вниз в течение времени превышающего заданное значение.",
+  "config.nr.directional_fall_limit_seconds": "Максимальное Время Падения",
+  "config.nr.directional_fall_limit_seconds.tooltip": "Максимальное время непрерывного падения до начала урона типа-пустоты.",
+  "config.nr.seconds": "%s seconds"
+}

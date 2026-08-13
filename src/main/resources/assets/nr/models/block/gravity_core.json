@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:block/cube_column",
+  "textures": {
+    "end": "nr:block/gravity_core_end",
+    "side": "nr:block/gravity_core_side"
+  }
+}

@@ -1,0 +1,34 @@
+{
+	"schemaVersion": 1,
+	"id": "nr",
+	"version": "${version}",
+	"name": "Gravini-changer-unofficial-port",
+	"description": "Gravini changer unofficial port",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"com.moigferdsrte.n.N"
+		],
+		"client": [
+			"com.moigferdsrte.n.NClient"
+		],
+		"modmenu": [
+			"com.moigferdsrte.n.client.NModMenu"
+		]
+	},
+	"mixins": [
+		"nr.mixins.json",
+		"nr.bedrockify.mixins.json",
+		"nr.seamlessportals.mixins.json"
+	],
+	"depends": {
+		"fabricloader": ">=0.19.3",
+		"minecraft": "~1.21.11",
+		"java": ">=21",
+		"fabric-api": "*",
+		"cloth-config": "*"
+	},
+	"recommends": {
+		"modmenu": "*"
+	}
+}

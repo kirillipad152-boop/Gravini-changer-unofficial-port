@@ -1,0 +1,33 @@
+{
+	"plugin": "com.moigferdsrte.n.mixin.plugin.NMixinPlugin",
+	"required": true,
+	"package": "com.moigferdsrte.n.mixin",
+	"compatibilityLevel": "JAVA_21",
+	"mixins": [
+		"EntityMixin",
+		"FallingBlockEntityMixin",
+		"FireworkRocketEntityMixin",
+		"LivingEntityMixin",
+		"PlayerMixin",
+		"PlayerDirectionalCollisionMixin",
+		"ServerGamePacketListenerImplMixin"
+	],
+	"client": [
+		"client.AvatarRendererMixin",
+		"client.CameraMixin",
+		"client.EntityGravityAnimationMixin",
+		"client.EntityRenderDispatcherMixin",
+		"client.EntityRenderStateMixin",
+		"client.EntityRendererMixin",
+		"client.GuiEntityRendererMixin",
+		"client.LocalPlayerMixin",
+		"client.ParticleMixin",
+		"client.ScreenEffectRendererMixin"
+	],
+	"injectors": {
+		"defaultRequire": 1
+	},
+	"overwrites": {
+		"requireAnnotations": true
+	}
+}

@@ -1,0 +1,10 @@
+{
+  "variants": {
+    "enabled=true": {
+      "model": "nr:block/gravity_core"
+    },
+    "enabled=false": {
+      "model": "nr:block/gravity_core_disabled"
+    }
+  }
+}

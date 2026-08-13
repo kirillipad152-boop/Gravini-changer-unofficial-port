@@ -1,0 +1,12 @@
+{
+  "plugin": "com.moigferdsrte.n.mixin.plugin.NMixinPlugin",
+  "required": false,
+  "package": "com.moigferdsrte.n.compat.seamlessportals.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "mixins": [
+    "SeamlessPortalsPlayerCollisionMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}
