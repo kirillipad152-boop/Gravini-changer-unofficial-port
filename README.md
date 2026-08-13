@@ -1,6 +1,8 @@
 ## About
 Fabric mod that rotates gravity per-player/per-entity in **Minecraft 1.21.11**. Gravity direction and strength are stored as attributes and can be changed at runtime. Gravity zones apply a per-region directional gravity without touching the persistent attribute.
 
+Unofficial port/fork of [GravityChanger](https://github.com/NightEpiphany/GravityChanger).
+
 ## Features
 - Per-entity gravity direction (attribute `nr:gravity_direction`, values 0..5 = DOWN, UP, NORTH, SOUTH, WEST, EAST) and strength (`nr:gravity_strength`, default 9.8, range 5..15)
 - Gravity zones (`/gravityzone`) with positional, stateless directional gravity
