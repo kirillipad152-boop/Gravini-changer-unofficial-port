@@ -14,7 +14,7 @@ Fabric mod — directional-gravity mod for **Minecraft 1.21.11**, distributed an
 - There is **no refmap** in the built jar. If a `@Inject/@ModifyVariable` handler signature doesn't match the target method, the game hard-crashes at startup with `Invalid descriptor ... Expected (...) but found (...)`.
 
 ## Intentional obfuscation — do NOT "fix"
-- Output jar is renamed to `???.jar` (both `tasks.jar` and `remapJar` `archiveFileName` in `build.gradle.kts`).
+- Output jar is `Gravini-changer-unofficial-port.jar` (both `tasks.jar` and `remapJar` `archiveFileName` in `build.gradle.kts`).
 - `fabric.mod.json`: `name` = `Gravini-changer-unofficial-port`, `description` = `Gravini changer unofficial port`, `icon` field removed, icon PNG deleted, `license` field removed (no license). Mod id = `nr`, package `com.moigferdsrte.n`, version `1.0.0`.
 
 ## Mixin setup

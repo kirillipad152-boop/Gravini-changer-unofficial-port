@@ -62,17 +62,11 @@ java {
 }
 
 tasks.jar {
-	val projectName = project.name
-	inputs.property("projectName", projectName)
-	archiveFileName.set("???.jar")
-
-	from("LICENSE") {
-		rename { "${it}_$projectName" }
-	}
+	archiveFileName.set("Gravini-changer-unofficial-port.jar")
 }
 
 tasks.named<net.fabricmc.loom.task.RemapJarTask>("remapJar") {
-	archiveFileName.set("???.jar")
+	archiveFileName.set("Gravini-changer-unofficial-port.jar")
 }
 
 // configure the maven publication
