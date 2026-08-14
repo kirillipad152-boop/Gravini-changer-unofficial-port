@@ -63,6 +63,10 @@ java {
 
 tasks.jar {
 	archiveFileName.set("Gravini-changer-unofficial-port.jar")
+
+	from("LICENSE") {
+		rename { "${it}_${project.name}" }
+	}
 }
 
 tasks.named<net.fabricmc.loom.task.RemapJarTask>("remapJar") {

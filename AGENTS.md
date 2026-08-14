@@ -15,7 +15,7 @@ Fabric mod — directional-gravity mod for **Minecraft 1.21.11**, distributed an
 
 ## Intentional obfuscation — do NOT "fix"
 - Output jar is `Gravini-changer-unofficial-port.jar` (both `tasks.jar` and `remapJar` `archiveFileName` in `build.gradle.kts`).
-- `fabric.mod.json`: `name` = `Gravini-changer-unofficial-port`, `description` = `Gravini changer unofficial port`, `icon` field removed, icon PNG deleted, `license` field removed (no license). Mod id = `nr`, package `com.moigferdsrte.n`, version `1.0.0`.
+- `fabric.mod.json`: `name` = `Gravini-changer-unofficial-port`, `description` = `Gravini changer unofficial port`, `icon` field removed, icon PNG deleted, `license` = `MIT`. Mod id = `nr`, package `com.moigferdsrte.n`, version `1.0.0`.
 
 ## Mixin setup
 - 3 configs: `nr.mixins.json` (required, common+client), `nr.bedrockify.mixins.json` + `nr.seamlessportals.mixins.json` (optional; shared plugin `NMixinPlugin` gates them by mod presence).

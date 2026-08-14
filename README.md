@@ -35,3 +35,6 @@ Gravity zones (permission level 2):
 
 ## Commands (legacy, removed in this port)
 No longer present: `/gravity set_base_direction`, `set_base_strength`, `view`, `reset`, `randomize_base_direction`, `set_relative_base_direction`, `set_dimension_gravity_strength`, `view_dimension_info`.
+
+## License
+[MIT](LICENSE)

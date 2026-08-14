@@ -4,6 +4,7 @@
 	"version": "${version}",
 	"name": "Gravini-changer-unofficial-port",
 	"description": "Gravini changer unofficial port",
+	"license": "MIT",
 	"environment": "*",
 	"entrypoints": {
 		"main": [
